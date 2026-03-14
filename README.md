@@ -1,6 +1,6 @@
-# x.y - Template
+# M.2 - Electronics
 
-Repository for "Template".
+Repository for "Electronics".
 
 
 ## Use instructions
